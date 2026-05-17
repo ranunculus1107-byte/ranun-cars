@@ -1,0 +1,23 @@
+{
+  "overview": "Ranun Cars is a luxury vehicle sales website featuring 30 vehicles across cars, bikes, and heavy vehicles. It includes a search-enabled listing page, buyer inquiry form with Razorpay-style payment mockup, vehicle safety ratings, and a rich dark-gold UI design.",
+  "features": [
+    "Home page with auto-playing hero carousel and search bar",
+    "30 vehicle listings (10 cars, 10 bikes, 10 heavy vehicles) with full specs and real photos",
+    "Buyer inquiry form with financing options and trade-in details",
+    "Razorpay-style payment UI mockup with UPI, Card, and Net Banking tabs",
+    "Vehicle safety ratings and features page for all 30 vehicles",
+    "About page with company info, team, and contact details",
+    "Luxury dark navy + gold UI with hover animations and responsive design"
+  ],
+  "category": "marketplace",
+  "tags": [
+    "vehicle-sales",
+    "cars",
+    "bikes",
+    "heavy-vehicles",
+    "luxury-ui",
+    "react",
+    "tailwind"
+  ],
+  "last_updated": "2026-05-17T14:50:38.831Z"
+}
