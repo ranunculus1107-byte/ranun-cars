@@ -45,6 +45,7 @@ export default defineConfig({
     react(),
   ],
   resolve: {
+    extensions: ['.mjs', '.js', '.jsx', '.ts', '.tsx', '.json'],
     alias: [
       {
         find: "declarations",
